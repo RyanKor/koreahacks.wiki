@@ -18,4 +18,4 @@
 |--------|-------------|
 | master | 사용하지 않는다. |
 | develop | 개발을 위한 브랜치. feature 브랜치에서 작업 후 병합한다. origin/develop으로 병합. |
-| feature | 하나의 기능을 개발할 때 dev 브랜치로부터 분기한다. |
+| feature | 하나의 기능을 개발할 때 develop 브랜치로부터 분기한다. |
